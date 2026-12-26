@@ -1,4 +1,3 @@
-# failover-zero-regression-tcs
 # Artifact Archive: Zero-Regression Improvement of Failover Probing Policies
 
 This archive accompanies the manuscript *"Zero-Regression Improvement of Failover Probing Policies: Sharp Thresholds and a Non-Monotone Complexity Landscape"* submitted to *Theoretical Computer Science* (Section A).
