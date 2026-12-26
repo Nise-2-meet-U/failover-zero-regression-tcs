@@ -1,0 +1,32 @@
+{
+  "title": "Replication and Lean 4 Verification Package for \"Zero-Regression Improvement of Failover Probing Policies: Sharp Thresholds and a Non-Monotone Complexity Landscape\"",
+  "upload_type": "software",
+  "description": "Self-contained Lean 4.37.1 formalizations (core library only, zero sorry, kernel-replayed via leanchecker) and independent Python/SAT finite-instance verification scripts accompanying the manuscript \"Zero-Regression Improvement of Failover Probing Policies: Sharp Thresholds and a Non-Monotone Complexity Landscape\" (submitted to Theoretical Computer Science, Section A). Extract SwitchDominance_TCS_Artifact_v1.zip and follow README.md to verify SHA-256 checksums, replay all Lean 4 modules, and run all finite-instance and reduction checkers.",
+  "creators": [
+    {
+      "name": "Lu, Yu",
+      "affiliation": "Nankai University; Chongqing Changan Wangjiang Industrial Group Co., Ltd."
+    },
+    {
+      "name": "Xiong, Zhoubing",
+      "affiliation": "Chongqing Changan Wangjiang Industrial Group Co., Ltd."
+    },
+    {
+      "name": "He, Bin",
+      "affiliation": "Chongqing Changan Wangjiang Industrial Group Co., Ltd."
+    },
+    {
+      "name": "Kuang, Jinjun",
+      "affiliation": "Chongqing Changan Wangjiang Industrial Group Co., Ltd."
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "strategy dominance",
+    "admissibility",
+    "NP-completeness",
+    "query complexity",
+    "black-box testing",
+    "Lean 4"
+  ]
+}
